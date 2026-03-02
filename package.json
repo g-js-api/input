@@ -1,0 +1,16 @@
+{
+  "name": "@g-js-api/input",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "A wrapper around the Infinite Inputs Geode mod for G.js, allowing you to detect mouse and keyboard input.",
+  "type": "module",
+  "devDependencies": {
+    "@g-js-api/g.js": "^5.7.13"
+  }
+}
